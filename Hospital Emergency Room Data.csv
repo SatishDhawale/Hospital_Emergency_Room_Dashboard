@@ -1,4 +1,4 @@
-﻿Patient Id,Patient Admission Date,Patient First Inital,Patient Last Name,Patient Gender,Patient Age,Patient Race,Department Referral,Patient Admission Flag,Patient Satisfaction Score,Patient Waittime,Patient Admission Flag
+﻿Patient_Id,Patient Admission Date,Patient First Inital,Patient Last Name,Patient Gender,Patient Age,Patient Race,Department Referral,Patient Admission Flag,Patient Satisfaction Score,Patient Waittime,Patient Admission Flag
 145-39-5406,20-03-2024 08:47,H,Glasspool,M,69,White,None,FALSE,10,39,FALSE
 316-34-3057,15-06-2024 11:29,X,Methuen,M,4,Native American/Alaska Native,None,TRUE,,27,TRUE
 897-46-3852,20-06-2024 09:13,P,Schubuser,F,56,African American,General Practice,TRUE,9,55,TRUE
